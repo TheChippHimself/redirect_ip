@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment Tracker - Form</title>
+  <link rel="stylesheet" href="/workspace/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" src="/workspace/js/form.js" defer></script>
+  <link rel="icon" href="data:,">
+  <meta name="color-scheme" content="light">
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <h1>Assignment Tracker</h1>
+      <nav class="nav">
+        <a href="/workspace/index.html" class="nav-link">Home</a>
+        <a href="/workspace/board.html" class="nav-link">Board</a>
+        <a href="/workspace/form.html" class="nav-link active">Form</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="assignmentForm" class="card form-card">
+      <h2>Add Assignment</h2>
+
+      <div class="form-field">
+        <label for="subject">What is the subject that has an assignment in?</label>
+        <select id="subject" name="subject" required>
+          <option value="">Select a subject</option>
+          <option value="CHEM101">CHEM101</option>
+          <option value="MATH101">MATH101</option>
+          <option value="CpE 101">CpE 101</option>
+          <option value="ENGG101">ENGG101</option>
+          <option value="PATHFIT101">PATHFIT101</option>
+          <option value="GEd 105 (RPH)">GEd 105 (RPH)</option>
+          <option value="GEd 108 (Art)">GEd 108 (Art)</option>
+          <option value="GEd 104 (TCW)">GEd 104 (TCW)</option>
+          <option value="NSTP">NSTP</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label for="title">What assignment is it?</label>
+        <input id="title" name="title" type="text" placeholder="e.g., Problem Set 3" required />
+      </div>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="dueDate">When will be the submission? (Date)</label>
+          <input id="dueDate" name="dueDate" type="date" required />
+        </div>
+        <div class="form-field">
+          <label for="dueTime">When will be the submission? (Time)</label>
+          <input id="dueTime" name="dueTime" type="time" required />
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="button primary">Submit</button>
+        <a href="/workspace/index.html" class="button">Cancel</a>
+      </div>
+
+      <p class="help-text">Submitting will add this to the board. Items marked as DONE will be removed automatically.</p>
+    </form>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <span id="backendStatus">Storage: Local</span>
+    </div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment Tracker - Home</title>
+  <link rel="stylesheet" href="/workspace/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" src="/workspace/js/home.js" defer></script>
+  <link rel="icon" href="data:,">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Simple assignment tracker with form and board views.">
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <h1>Assignment Tracker</h1>
+      <nav class="nav">
+        <a href="/workspace/index.html" class="nav-link active">Home</a>
+        <a href="/workspace/board.html" class="nav-link">Board</a>
+        <a href="/workspace/form.html" class="button primary">Add Assignment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <h2>Not Yet Done</h2>
+        <div class="actions">
+          <button id="refreshBtn" class="button">Refresh</button>
+        </div>
+      </div>
+      <div id="pendingList" class="list"></div>
+      <div class="card-footer">
+        <a href="/workspace/form.html" class="button primary">Go to Form</a>
+      </div>
+    </section>
+
+    <section class="card subtle">
+      <h3>About</h3>
+      <p>This page shows assignments marked as <strong>NOT YET DONE</strong>, sorted by submission date/time. Use the button above to add a new assignment, or switch to the Board to view by subject and mark work as done.</p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <span id="backendStatus">Storage: Local</span>
+    </div>
+  </footer>
+</body>
+</html>
+
